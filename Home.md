@@ -237,4 +237,5 @@ Two ways:
   * the thing which is labeled refers to the thing which labels it
   * overrides any other label specified elsewhere
  
- 
+Useful reminders:
+on Google maps set `role="application" aria-hidden="true"` so that it is marked as a web application and hidden by screen readers
