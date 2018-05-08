@@ -196,3 +196,45 @@ The picture element can contain 2 (or more) source elements to provide optional 
 
 * Not all browsers support the picture element yet, so we need to use the picture fill polyfill (small JavaScript file that enables you to use source set and other new responsive image elements on browsers that don't yet support them).
 
+# Lesson 11: Focus
+
+## 6. Using Tabindex
+tabindex attribute can be applied to any HTML element:
+* `tabindex=-"1"` means that the element will not be in the tab order (but can be programmatically focused with `focus()` method in JavaScript)
+  * useful for off screen content which appears on screen in response to a user event
+* `tabindex="0"` will add the element to the natural tab order, plus, that element will also be focused by calling its focus method
+* `tabindex="1"` (or any number >0) will jump the element to the front of the tab order, regardless of where it is in the DOM. 
+  * Discouraged, considered a bit of an anti-pattern!
+  * confusing for screen reader users who navigate the DOM in a linear fashion
+
+## 11. Skip Links
+
+
+# Lesson 12: Semantics Basics
+### 14. Quiz: Labeling Input Elements
+Two ways:
+1. wrap the input element in a label element
+2. use the `label for` adding the id of the input element to be associated
+
+### 16. Quiz: Labeling images with ALT Text
+* All images should have an ALT attribute
+* Important images should have descriptive ALT text that just describes what the image is
+* Decorative images should have blank ALT text so that the screen reader will skip the element completely
+
+
+# Lesson 13: Navigating Content
+### 8. Link Text
+3 Link Anti-patterns [...]
+* do not use span tag with some link styling
+* do not use an anchor tag without an href attribute
+
+# Lesson 14: ARIA
+### 7. More Ways to Label
+1. aria-label allows us to specify a string directly to be used as the accessible label
+  * overrides any other native labeling mechanism such as a label element
+2. aria-labelledby allows us to specify an element ID to refer to another element in the DOM as this element's label.
+  * may be used on any element, not just labellable elements
+  * the thing which is labeled refers to the thing which labels it
+  * overrides any other label specified elsewhere
+ 
+ 
