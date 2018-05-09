@@ -239,3 +239,5 @@ Two ways:
  
 Useful reminders:
 on Google maps set `role="application" aria-hidden="true"` so that it is marked as a web application and hidden by screen readers
+
+# Lesson 17: Introducing the Service Worker
