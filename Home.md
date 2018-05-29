@@ -1,3 +1,6 @@
+# Sublime
+* CTRL + SHIFT + P command palette
+
 # Lesson 2: Starting Small
 [Video](https://classroom.udacity.com/nanodegrees/nd024/parts/0bf842e9-7269-42de-b68b-812ca7823517/modules/e08f25bf-f172-4fb8-9812-b09ca908ae37/lessons/3494350031/concepts/35764085970923)
 
